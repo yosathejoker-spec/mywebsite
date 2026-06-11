@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova | Premium Phone Shop</title>
+    <link rel="shortcut icon" href="icon.jpg" type="image/jpg">
+    <link rel="stylesheet" href="pro.css">
+</head>
+<body>
+     <!-- Product -->
+     <section id="products" class="products-section" style="background-color: var(--bg-light);">
+            <div class="container">
+                <h2 class="section-title">Trending Smartphones</h2>
+                <p class="section-subtitle">Discover our best-selling models from top brands.</p>
+
+                <div class="category-filters">
+                    <button class="filter-btn active">All</button>
+                    <button class="filter-btn">Apple</button>
+                    <button class="filter-btn">Samsung</button>
+                    <button class="filter-btn">Google</button>
+                    <button class="filter-btn">OnePlus</button>
+                </div>
+
+                <div class="product-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <span class="product-badge">New</span>
+                        <div class="product-img">
+                            <img src="iphone 15.jpg" alt="iPhone 15 Pro">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-brand">Apple</span>
+                            <h3 class="product-title">iPhone 15 Pro Max</h3>
+                            <span class="product-price">$1,199</span>
+                            <button class="btn-cart" onclick="addToCart('iPhone 15 Pro Max')">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="ultra s24.jpg" alt="Samsung S24">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-brand">Samsung</span>
+                            <h3 class="product-title">Galaxy S24 Ultra</h3>
+                            <span class="product-price"><span class="old-price">$1,299</span> $1,149</span>
+                            <button class="btn-cart" onclick="addToCart('Galaxy S24 Ultra')">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <span class="product-badge" style="background-color: #28a745;">Best Seller</span>
+                        <div class="product-img">
+                            <img src="pixle 8 pro.jpg" alt="Google Pixel 8">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-brand">Google</span>
+                            <h3 class="product-title">Pixel 8 Pro</h3>
+                            <span class="product-price">$999</span>
+                            <button class="btn-cart" onclick="addToCart('Google Pixel 8 Pro')">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="one + 12.jpg" alt="OnePlus 12">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-brand">OnePlus</span>
+                            <h3 class="product-title">OnePlus 12</h3>
+                            <span class="product-price">$799</span>
+                            <button class="btn-cart" onclick="addToCart('OnePlus 12')">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 5 -->
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="iphone 14.jpg" alt="iPhone 14">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-brand">Apple</span>
+                            <h3 class="product-title">iPhone 14</h3>
+                            <span class="product-price"><span class="old-price">$799</span> $699</span>
+                            <button class="btn-cart" onclick="addToCart('iPhone 14')">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card">
+                        <div class="product-img">
+                            <img src="xiaoi 13T.jpg" alt="Xiaomi 13">
+                        </div>
+                        <div class="product-info">
+                            <span class="product-brand">Xiaomi</span>
+                            <h3 class="product-title">Xiaomi 13T Pro</h3>
+                            <span class="product-price">$650</span>
+                            <button class="btn-cart" onclick="addToCart('Xiaomi 13T Pro')">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+</body>
+</html>
